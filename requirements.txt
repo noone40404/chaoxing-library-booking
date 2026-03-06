@@ -1,0 +1,4 @@
+playwright>=1.40.0
+google-generativeai>=0.3.0
+Pillow>=10.0.0
+requests>=2.31.0
